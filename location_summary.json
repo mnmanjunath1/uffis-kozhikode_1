@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T18:11:22.463491+00:00",
-  "live_headlines_fetched": 28,
+  "generated_at": "2026-11-30T00:19:24.243339+00:00",
+  "live_headlines_fetched": 29,
   "localities": {
     "Palayam": {
       "fused_score": 38.0,
@@ -59,10 +59,10 @@
       "review_status": "AUTO_INFORMATIONAL"
     },
     "Beypore": {
-      "fused_score": 38.4,
+      "fused_score": 38.0,
       "alert_band": "YELLOW",
       "nlp_score": 0.0,
-      "rain_score": 1.2,
+      "rain_score": 0.0,
       "review_status": "AUTO_INFORMATIONAL"
     },
     "Medical College": {
